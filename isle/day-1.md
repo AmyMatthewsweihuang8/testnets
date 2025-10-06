@@ -32,3 +32,4 @@ Day 1 will involve launching a single top-N chain to introduce Partial Set Secur
   * Hypha nodes will start 15 minutes after the spawn time
 * [Opt-in](./instructions.md#opt-in-to-a-consumer-chain) after the CCV channel is established
 * [Set a commission rate](./instructions.md#set-a-commission-rate-in-a-consumer-chain) before the consumer chain is offboarded
+<!-- Auto-update: 2025-10-06T09:43:34.918364 -->
