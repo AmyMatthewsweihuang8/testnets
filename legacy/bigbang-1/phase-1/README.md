@@ -193,3 +193,5 @@ This section applies to those who are looking to join the testnet post genesis.
 ## Useful Links
 ### Explorers: [Aneka](https://bigbang.aneka.io) [BigDipper](https://bigbang.bigdipper.live)
 ### Faucet: https://faucet.bigbang.vitwit.com
+
+<!-- Auto-update: 2025-10-10T03:42:58.946775 -->
