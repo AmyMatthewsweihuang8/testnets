@@ -32,3 +32,5 @@ $NODE_HOME/cosmovisor/upgrades/v17/bin/gaiad
         │   └── gaiad
         └── upgrade-info.json
 ```
+
+<!-- Auto-update: 2025-10-12T12:46:41.962047 -->
